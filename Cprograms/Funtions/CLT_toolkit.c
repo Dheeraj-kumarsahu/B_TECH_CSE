@@ -39,12 +39,14 @@ int factorial(int d){
 
 int main(){
     int choice;
-    printf("CLT Toolkit\n");
-    printf("1. Add\n");
-    printf("2. Max\n");
-    printf("3. Min\n");
-    printf("4. Even or Odd\n"); 
-    printf("5. Factorial\n");
+    do {
+        printf("CLT Toolkit\n");
+        printf("1. Add\n");
+        printf("2. Max\n");
+        printf("3. Min\n");
+        printf("4. Even or Odd\n"); 
+        printf("5. Factorial\n");
+        printf("6. Exit\n");    
     printf("Enter your choice: ");
     scanf("%d", &choice);
     switch (choice){
@@ -79,8 +81,12 @@ int main(){
                 printf("Factorial: %d\n", factorial(d));
             }
             break;
+        case 6:
+            printf("Exiting the program.\n");
+            break;
         default:
             printf("Invalid choice!\n");
     }
-    return 0;
+}while (choice != 6);
+return 0;
 }
